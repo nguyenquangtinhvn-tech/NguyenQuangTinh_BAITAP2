@@ -1,0 +1,100 @@
+@charset "utf-8";
+
+/* ===== FONT ===== */
+@font-face {
+    font-family: Raleway-Regular;
+    src: url("../Fonts/Raleway-Regular.ttf");
+}
+
+@font-face {
+    font-family: Raleway-Bold;
+    src: url("../Fonts/Raleway-Bold.ttf");
+}
+
+/* ===== GLOBAL ===== */
+body {
+    font-family: Raleway-Regular;
+    font-size: 16px;
+    line-height: 30px;
+    color: #777;
+}
+
+.container-fluid {
+    padding: 0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar-light .navbar-nav .nav-link {
+    color: #272727;
+    padding: 10px 20px;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .active > .nav-link {
+    background-color: #ff3c41;
+    color: #fff;
+    font-family: Raleway-Bold;
+    font-size: 12px;
+}
+
+/* ===== SLIDER ===== */
+.carousel-inner img {
+    width: 100%;
+}
+
+/* ===== TITLE ===== */
+.title {
+    font-size: 40px;
+    text-align: center;
+    font-family: Raleway-Bold;
+    color: #1b1b1b;
+    letter-spacing: 2px;
+    padding: 60px 0;
+}
+
+/* ===== ABOUT ===== */
+.about-img img {
+    width: 100%;
+}
+
+.about-content h3 {
+    font-size: 26px;
+    font-family: Raleway-Bold;
+    color: #3c3c3c;
+}
+
+.about-content button {
+    background: none;
+    border: 3px solid #76daff;
+    padding: 10px 25px;
+    font-size: 12px;
+    font-family: Raleway-Bold;
+    color: #3c3c3c;
+}
+
+/* ===== SERVICES ===== */
+.about-icon {
+    font-size: 40px;
+    color: #76daff;
+    margin-bottom: 15px;
+}
+
+.about-service h4 {
+    font-size: 20px;
+    font-family: Raleway-Bold;
+    letter-spacing: 2px;
+    color: #222;
+}
+
+.about-service p {
+    font-size: 16px;
+    color: #777;
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width: 992px) {
+    .about-img,
+    .about-content {
+        text-align: center;
+    }
+}
